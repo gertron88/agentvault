@@ -1,0 +1,48 @@
+{
+  "name": "@agentvault/skill",
+  "version": "0.1.0",
+  "description": "Treasury and portfolio management for AI agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "agentvault",
+    "treasury",
+    "portfolio",
+    "crypto",
+    "wallet",
+    "ai-agent",
+    "openclaw",
+    "clawdbot"
+  ],
+  "author": "Gertron",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.11.0",
+    "@solana/web3.js": "^1.91.0",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0",
+    "eslint": "^8.56.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentvault/skill.git"
+  }
+}
